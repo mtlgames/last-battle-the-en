@@ -9,6 +9,13 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-name-entry.png" alt="Name entry" width="49%">
+  <img src="docs/screenshots/02-title.png" alt="Title" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
