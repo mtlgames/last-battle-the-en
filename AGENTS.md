@@ -11,7 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Saves:    `python -X utf8 tools/debug/make_saves.py` (game-written FILE1 + stress saves in `work/saves/`, each loaded and asserted in game); edit one: `tools/debug/save.py dump|edit` (money, flags, room, any saved WRAM byte)
 - Coverage: `python -X utf8 tools/debug/textcover_run.py work/qa/cover [--rooms 1-5]`, then `python -X utf8 $SKILL/scripts/textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv --mask 0xFFFFFFFFFFFF` (keys: `docs/re/debug.md` §Text coverage)
 - Release:  `python -X utf8 tools/release.py` (patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Last Battle, The (Japan).sfc` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own MesenCE QA fork in `tools/mesen/` (release `qa-1`, https://github.com/minhnhattonthat/MesenCE/releases/download/qa-1/Mesen_qa-1_Windows.zip, via `$SKILL/scripts/fetch_emu.py mesen`; gitignored; settings in `tools/emu-config/`). Savestates: `work/states/`.
